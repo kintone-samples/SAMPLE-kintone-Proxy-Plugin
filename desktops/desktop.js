@@ -1,3 +1,11 @@
+/*
+ * Secure plugin customize
+ * Copyright (c) 2025 Cybozu
+ *
+ * Licensed under the MIT License
+ * https://opensource.org/license/mit/
+ */
+
 ((PLUGIN_ID) => {
   'use strict';
 
